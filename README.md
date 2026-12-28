@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=1000&color=556B2F&center=true&vCenter=true&width=1100&height=130&lines=HELL+LET+LOOSE+HACK+2026;ESP+%7C+AIMBOT+%7C+GOD+MODE;HOLD+THE+LINE" alt="Hell Let Loose Hack 2026" />
 
 <br/>
+<img width="446" height="326" alt="image" src="https://github.com/user-attachments/assets/321aa909-1668-4dba-8870-7dffbc81b7ca" />
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-556B2F?style=for-the-badge&labelColor=0D0D0D" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-0D0D0D?style=for-the-badge&labelColor=556B2F" />
